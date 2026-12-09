@@ -112,7 +112,7 @@ encryption, explainable findings and German address recognizers.<br>
 <td width="50%" valign="top">
 
 **[portfolio-website](https://github.com/edv-wagner/portfolio-website)**<br>
-My portfolio at [edv-wagner.com](https://edv-wagner.com): content-driven project pages,
+The previous, now archived version of my portfolio at [edv-wagner.com](https://edv-wagner.com): content-driven project pages,
 scroll animations and a light/dark theme.<br>
 <sub>Vue 3 · TypeScript · Tailwind · GSAP</sub>
 
